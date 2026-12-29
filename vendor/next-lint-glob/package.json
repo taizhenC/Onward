@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "The pinned Next.js ESLint directory globSync API without the vulnerable braces package.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "index.cjs",
   "dependencies": {
     "glob": "13.0.6",

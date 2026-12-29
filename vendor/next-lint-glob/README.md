@@ -1,7 +1,7 @@
 # Next ESLint directory glob compatibility
 
 This local package replaces only the `fast-glob` dependency of the pinned
-`@next/eslint-plugin-next@15.5.26`. The replacement has its own honest package
+`@next/eslint-plugin-next@15.5.31`. The replacement has its own honest package
 identity and version; it does not claim to be a patched upstream fast-glob.
 
 The supported call is the one used by Next's `get-root-dirs.js`:
@@ -10,7 +10,7 @@ review before adding a consumer. The regression script pins the actual caller,
 enumerates its consumers, compares installed code with the authored source,
 checks directory roots, and exercises the real internal-link lint rule.
 
-Published `glob@13.0.6` performs the filesystem traversal. The wrapper preserves
+Published `glob@15.0.19` performs the filesystem traversal. The wrapper preserves
 literal roots, excludes files, follows directory links, and adjusts terminal
 globstars and relative path spelling for the Next root-directory contract.
 Directory discovery order is not a stable upstream contract; tests compare

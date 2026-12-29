@@ -21,9 +21,14 @@ const referenceArgument = process.argv.slice(2).find((argument) => argument.star
 assert.equal(process.argv.length - 2, referenceArgument ? 1 : 0, "Only the optional read-only reference path is accepted");
 const reference = referenceArgument ? require(path.resolve(referenceArgument.split("=").slice(1).join("="))) : null;
 
-assert.equal(pluginPackage.version, "15.5.26", "Review the glob contract before changing the Next plugin version");
+assert.equal(pluginPackage.version, "15.5.31", "Review the glob contract before changing the Next plugin version");
 assert.equal(pluginPackage.dependencies["fast-glob"], "3.3.1");
-assert.equal(pluginRequire("fast-glob/package.json").name, "@onward/next-lint-glob");
+const adapterPackage = pluginRequire("fast-glob/package.json");
+assert.equal(adapterPackage.name, "@onward/next-lint-glob");
+assert.deepEqual(adapterPackage.dependencies, require("../vendor/next-lint-glob/package.json").dependencies);
+const adapterRequire = createRequire(pluginRequire.resolve("fast-glob"));
+const globVersion = adapterRequire("glob/package.json").version;
+assert.equal(globVersion, adapterPackage.dependencies.glob, "Install the reviewed glob version");
 assert.deepEqual(Object.keys(installedGlob), ["globSync"]);
 assert.equal(
   createHash("sha256").update(fs.readFileSync(rootUtilityPath)).digest("hex"),
@@ -155,4 +160,4 @@ try {
   fs.rmSync(fixture, { recursive: true, force: true });
 }
 
-console.log(JSON.stringify({ ok: true, rootCases: rootCases.length, actualNextRuleCases: ruleCases, rejectedUnsupportedCalls: 5, differentialCases, pluginVersion: pluginPackage.version, replacement: "@onward/next-lint-glob@1.0.0", globVersion: "13.0.6" }));
+console.log(JSON.stringify({ ok: true, rootCases: rootCases.length, actualNextRuleCases: ruleCases, rejectedUnsupportedCalls: 5, differentialCases, pluginVersion: pluginPackage.version, replacement: `${adapterPackage.name}@${adapterPackage.version}`, globVersion }));

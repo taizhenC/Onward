@@ -6,8 +6,8 @@
   "license": "SEE LICENSE IN LICENSE",
   "main": "index.cjs",
   "dependencies": {
-    "glob": "13.0.6",
-    "minimatch": "10.2.6",
+    "glob": "15.0.19",
+    "minimatch": "11.0.31",
     "picomatch": "4.0.4"
   }
 }

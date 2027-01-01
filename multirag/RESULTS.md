@@ -49,7 +49,7 @@ These are development diagnostics for ranking, with no keyword or provider compa
 - 26 Python tests and five Node tests passed. Tests cover real embedding inference, parallel branches, conditional tool use, age eligibility, deduplication, crisis precedence, isolation of drafts, prompt order and rejection of incomplete live evidence.
 - A launch on loopback returned six candidates for a synthetic disclosure and six crisis resources for an urgent input. The browser-origin guard rejected an unsolicited origin. A live CLI request without a key returned an error and no story.
 - All 64 local verification and build commands from the repository workflow passed, including lint, type checking, the 63-figure validator, 20 smoke assertions, 49/49 critical crisis examples and the production build. The safety suite also flagged seven contextual phrases for review.
-- The separate high-severity dependency audit reported GHSA-2xrw-5p2q-h55j in the existing ESLint dependency js-yaml 4.3.2. The production-only audit found zero vulnerabilities. No existing dependency lock or release evidence changed.
+- The first dependency audit flagged GHSA-2xrw-5p2q-h55j in ESLint’s development dependency js-yaml 4.3.2. The pre-merge lockfile update to 4.3.3 cleared the advisory. Both the full audit and the production-only audit then reported zero vulnerabilities.
 
 ## Reproduction
 

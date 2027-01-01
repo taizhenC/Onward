@@ -1,0 +1,164 @@
+{
+  "cases": [
+    {
+      "age": 28,
+      "feeling": "I set my alarm for four so I can write before my shift at the bakery. I've got a drawer full of finished books and I'm starting to think I could really use the sleep.",
+      "expect": "butler",
+      "plausibleWrong": "bronte_c",
+      "hard": true,
+      "confusionGroup": "unsold_books"
+    },
+    {
+      "age": 28,
+      "feeling": "My cousins and I still have boxes of our poetry collection in the garage. Now the last editor on my list has passed on my debut mystery. She liked the dialogue, though. Do I send her the sequel?",
+      "expect": "bronte_c",
+      "plausibleWrong": "butler",
+      "hard": true,
+      "confusionGroup": "unsold_books"
+    },
+    {
+      "age": 34,
+      "feeling": "I finally landed a contract to illustrate a series. Then I got the same diagnosis as Dad. I'm back in my childhood bedroom and by lunch I'm too tired to hold a pencil.",
+      "expect": "oconnor",
+      "plausibleWrong": "nightingale",
+      "hard": true,
+      "confusionGroup": "limited_energy"
+    },
+    {
+      "age": 34,
+      "feeling": "I got an award for running the shelters during the floods. Months later I still need a nap after a shower. Everyone wants me back on site. Could I train the volunteers over video instead?",
+      "expect": "nightingale",
+      "plausibleWrong": "oconnor",
+      "hard": true,
+      "confusionGroup": "limited_energy"
+    },
+    {
+      "age": 43,
+      "feeling": "When I missed the national team I put everything into my career at the bank. Yesterday they gave my deputy the branch. Even thinking about retraining makes me wonder how many more times I can do this.",
+      "expect": "wang",
+      "plausibleWrong": "chandler",
+      "hard": true,
+      "confusionGroup": "career_reset"
+    },
+    {
+      "age": 43,
+      "feeling": "I used to manage a whole branch. Too many mornings showing up hungover cost me that job and any decent reference. I'm down to my last paycheck and learning to fix phones from videos.",
+      "expect": "chandler",
+      "plausibleWrong": "wang",
+      "hard": true,
+      "confusionGroup": "career_reset"
+    },
+    {
+      "age": 49,
+      "feeling": "Since my husband died the directors keep suggesting I let his deputy run our firm. I know these people from dinner parties. What if I chair a meeting and they all see how little I know?",
+      "expect": "graham",
+      "plausibleWrong": "lee",
+      "hard": true,
+      "confusionGroup": "family_inheritance"
+    },
+    {
+      "age": 49,
+      "feeling": "My brother left me enough to start a lab in the specialty my parents steered me away from as a girl. The family assumes I'll donate to their usual charities. I feel guilty even looking at equipment.",
+      "expect": "lee",
+      "plausibleWrong": "graham",
+      "hard": true,
+      "confusionGroup": "family_inheritance"
+    },
+    {
+      "age": 26,
+      "feeling": "The charity loves having me in its ads. When my friend and I offered them our cheaper water filter design they sent me a makeup schedule for the next shoot. Did they even open the attachment?",
+      "expect": "lamarr",
+      "plausibleWrong": "anning",
+      "hard": true,
+      "confusionGroup": "technical_contribution"
+    },
+    {
+      "age": 26,
+      "feeling": "I get paid to collect water samples. The researchers called my unusual readings a mistake, then presented them at a conference I couldn't attend. My name was missing. I'm studying chemistry after work just to argue my case.",
+      "expect": "anning",
+      "plausibleWrong": "lamarr",
+      "hard": true,
+      "confusionGroup": "technical_contribution"
+    },
+    {
+      "age": 25,
+      "feeling": "I can't find a single trade school here willing to train a Black woman as a mechanic. I'm spending my tips on language lessons because a program overseas said I could apply. It feels like such a gamble.",
+      "expect": "coleman",
+      "plausibleWrong": "carver",
+      "hard": true,
+      "confusionGroup": "blocked_training"
+    },
+    {
+      "age": 25,
+      "feeling": "I moved across the country with an acceptance email. At registration they saw I was Black and suddenly there was no spot. I'm doing odd jobs and studying on my own. I dread applying anywhere else.",
+      "expect": "carver",
+      "plausibleWrong": "coleman",
+      "hard": true,
+      "confusionGroup": "blocked_training"
+    },
+    {
+      "age": 22,
+      "feeling": "Dad covers tuition as long as I stick with accounting. He laughs at my scripts. I keep pricing out how many shifts I'd need at the diner if I switched to film and lost his help.",
+      "expect": "hughes",
+      "plausibleWrong": "darwin",
+      "hard": true,
+      "confusionGroup": "family_objections"
+    },
+    {
+      "age": 22,
+      "feeling": "I turned down a field trip with a research crew because Dad said I'd jeopardize my accounting job. My aunt thinks she can talk him around. I'm embarrassed to call the crew back and ask what I'd be doing.",
+      "expect": "darwin",
+      "plausibleWrong": "hughes",
+      "hard": true,
+      "confusionGroup": "family_objections"
+    },
+    {
+      "age": 20,
+      "feeling": "Everyone at church chipped in for my music lessons and I didn't get into the academy. A club offered me weekend sets. I'm thinking of using a stage name so word won't get back to Mom.",
+      "expect": "simone",
+      "plausibleWrong": "tallchief",
+      "hard": true,
+      "confusionGroup": "stage_name"
+    },
+    {
+      "age": 20,
+      "feeling": "I got the gig. Now my manager wants a stage name that sounds more European because audiences supposedly expect that from a classical musician. I want my grandparents to see our surname on the program.",
+      "expect": "tallchief",
+      "plausibleWrong": "simone",
+      "hard": true,
+      "confusionGroup": "stage_name"
+    },
+    {
+      "age": 31,
+      "feeling": "I've shown the clinic years of test results linking these flare-ups to an infection. The senior doctors still blame stress. I'm so frustrated I'm tempted to make myself the test case.",
+      "expect": "marshall",
+      "plausibleWrong": "banting",
+      "hard": true,
+      "confusionGroup": "medical_skepticism"
+    },
+    {
+      "age": 31,
+      "feeling": "My clinic barely sees a patient a week. While prepping a class I thought of a possible treatment, but I've never tested it. The department chair scoffed when I asked to borrow a bench. Should I keep pushing?",
+      "expect": "banting",
+      "plausibleWrong": "marshall",
+      "hard": true,
+      "confusionGroup": "medical_skepticism"
+    },
+    {
+      "age": 24,
+      "feeling": "I'm the oldest student in the room by miles. Our tutor gets the teenagers laughing at me whenever I read aloud. I want to drop out but the neighbors pooled their savings to send me here.",
+      "expect": "andersen",
+      "plausibleWrong": "hurston",
+      "hard": true,
+      "confusionGroup": "late_schooling"
+    },
+    {
+      "age": 24,
+      "feeling": "I left school to earn money cleaning offices. Now that I can finally go back, the free classes are only for teenagers. I keep staring at the birth year box. Would they actually check?",
+      "expect": "hurston",
+      "plausibleWrong": "andersen",
+      "hard": true,
+      "confusionGroup": "late_schooling"
+    }
+  ]
+}

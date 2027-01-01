@@ -44,6 +44,14 @@ Using just an analogy and an event for everyone initially scored 45/101 on the o
 
 These are development diagnostics for ranking, with no keyword or provider comparison claimed for the 300-person pool. The original benchmark cannot establish 98% generalization to the new stories. Before publishing them, verify references, prepare complete evidence-backed passages, review each story, and test new cases with comparable document depth on both sides.
 
+### After the episode edits
+
+The table above records the [original run](stress-results.json). The [rerun](stress-results-readability.json) includes 57 wording revisions and removes the unverified interval before Harriet Tubman’s first return. Only the episode text changed. All 237 drafts still await source verification.
+
+With 300 profiles, first choices on the development set fell from 19/24 to **18/24**. The original positives stayed at 100/101 and the holdout stayed at 18/24. All three top-six counts held steady. The separate 63-person evaluation reproduced [all four offline reports](offline.json) byte for byte.
+
+In the one development case that changed first choice, Harland Sanders moved ahead of Akira Kurosawa. Neither profile changed. The matcher scales episode similarities across all age-eligible profiles. Kurosawa’s raw similarities stayed the same, but his score before routing fell from 0.918 to 0.824 as the other episodes changed. Sanders stayed at 0.907. Both runs returned the same six candidates for this case.
+
 ## Checks performed
 
 - 26 Python tests and five Node tests passed. Tests cover real embedding inference, parallel branches, conditional tool use, age eligibility, deduplication, crisis precedence, isolation of drafts, prompt order and rejection of incomplete live evidence.
@@ -53,4 +61,4 @@ These are development diagnostics for ranking, with no keyword or provider compa
 
 ## Reproduction
 
-The [run instructions](README.md) cover setup, offline comparisons and the real paired command. See [original metrics](offline.json) and [300-person metrics](stress-results.json) for counts and fingerprints. No run in these files contains a real Cerebras verdict. Each live block must achieve at least 99/101 and a strict win over keyword using the same real judge. The trust checks must be reported separately.
+The [run instructions](README.md) cover setup, offline comparisons and the real paired command. See [original metrics](offline.json) and [current 300-person metrics](stress-results-readability.json) for counts and fingerprints. No run in these files contains a real Cerebras verdict. Each live block must achieve at least 99/101 and a strict win over keyword using the same real judge. The trust checks must be reported separately.

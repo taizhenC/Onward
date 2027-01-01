@@ -32,14 +32,14 @@ const story = {
       title: "A very small sound",
       paragraphs: [
         "He counted again. The answer remained inconveniently faithful. Across the street, somebody was whistling a tune that was not theirs. Irving had carried trays to other people's music for so long that he had imagined publication would sound different from an ordinary night.",
-        "He tapped a coin against the wood. That was the sound it made. There would still be work tomorrow, still orders to remember, still the awkward arithmetic of what he had earned. He folded the music until his own name disappeared inside it.",
+        "He tapped a coin against the wood. So that was the sound of it. Tomorrow there would still be orders to remember and trays to carry. He folded the music until his own name disappeared inside it.",
       ],
     },
     {
       role: "response",
       title: "The folded corner",
       paragraphs: [
-        "The pianist returned for something left near the keyboard. Irving almost slipped the paper into his pocket. Instead he opened it, smoothing the crease with the edge of his hand. The other man's name was there too. This disappointment had more than one owner.",
+        "The pianist came back for something he had left by the keyboard. Irving almost slipped the paper into his pocket. Instead he opened it, smoothing the crease with the edge of his hand. There was the other man's name beside his.",
         "He pointed to a line in the second verse. It still bothered him. There were too many words crowding the end, as though the singer had to catch a departing train. He hummed the phrase badly. The pianist sat down, coat still on.",
       ],
     },
@@ -48,14 +48,14 @@ const story = {
       title: "Too many words",
       paragraphs: [
         "They tried taking a word away. Now the line meant almost nothing. Irving replaced it with another and discovered that a shorter word could be just as clumsy. The pianist played the passage again. Somewhere behind them a bucket knocked against a door.",
-        "There was nothing grand about this part. Irving was tired, and the tune had become irritating through repetition. He wanted to announce that the whole business was foolish. Instead he asked for the beginning once more, slower, so he could hear where he was rushing.",
+        "By now Irving was heartily sick of the tune. He was on the point of saying so when he heard himself asking for the beginning once more, slower this time. He wanted to catch the exact spot where he started to rush.",
       ],
     },
     {
       role: "turning_point",
       title: "Room for a breath",
       paragraphs: [
-        "He left a little space where he had been forcing another word. The melody passed through it without trouble. When they reached the end, neither man hurried to start again. Irving looked at the blank place on the paper and made a small mark.",
+        "He left a little space where he had been forcing another word. The melody passed through it without trouble. When they reached the end, neither man hurried to start again. Irving made a small mark on the printed sheet where he had taken a breath.",
         "It did not improve the evening's earnings. It might never interest anyone beyond this table. But the line was easier to sing, and they both knew why. For the first time that night, he was looking at the song instead of measuring the coins.",
       ],
     },
@@ -63,16 +63,16 @@ const story = {
       role: "became",
       title: "Separate pockets",
       paragraphs: [
-        "Before leaving, he gathered the money. He did not throw it down or pretend it was enough. He put it carefully into one pocket, then folded the music along its existing crease and put that into another. Neither thing had turned into the other.",
-        "At the door he tried the new line under his breath. He forgot the change halfway through and started again. Behind him, the pianist supplied the opening notes. Irving waited for them, then joined in before they went out into the street.",
+        "Before leaving, he gathered the coins, one by one, from the long line he had made. They went into one pocket. He folded the music along the old crease and slipped it into the other.",
+        "At the door he tried the line under his breath. He forgot the change halfway through and started again. Behind him, the pianist supplied the opening notes. Irving waited for them. This time he had breath to spare.",
       ],
     },
     {
       role: "bridge",
       title: "What the page can hold",
       paragraphs: [
-        "This evening is invented; it cannot tell us what Irving Berlin thought about beginning. It leaves a song and a small payment beside each other, without making either disappear. The money matters. So does the work that the money cannot fully describe.",
-        "Your circumstances may have little in common with his. There is no promised reward tucked into this ending. Only a little room for mixed feelings: wanting recognition, needing an income, and perhaps still caring about the thing you made with someone else.",
+        "Irving Berlin recalled a small profit on that first song. The evening in the café is invented, down to the tap of the coin and the sound of the piano at closing time.",
+        "Perhaps you know what it costs to spend an evening working on something that pays so little. And perhaps you know the pleasure of getting one stubborn line to sing. Both can come home with you.",
       ],
     },
   ],

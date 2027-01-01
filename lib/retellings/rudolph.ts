@@ -30,14 +30,14 @@ const story = {
       title: "The unused afternoon",
       paragraphs: [
         "At home, she rolled her socks together, unrolled them, and rolled them again. There was nothing remarkable to report. She had gone, watched, played a little, and come back. Wanting more had not made the minutes on the court any longer.",
-        "She considered leaving the shoes beneath the chair for a while. Not giving up basketball forever; that was too large a thought. Just missing the next afternoon, so she would not have to bring home quite so much unused wanting.",
+        "She thought about leaving the shoes under the chair tomorrow. She still wanted to play basketball. It was the prospect of sitting through another game with her hands on her knees that made her hesitate.",
       ],
     },
     {
       role: "response",
       title: "A different invitation",
       paragraphs: [
-        "When the basketball players were invited to try running, Wilma's first thought was still about basketball. Another way to stay active might be useful. She did not recognize a calling in the invitation. She recognized somewhere she could go after school.",
+        "When a coach invited the basketball players to try running, Wilma's first thought was still about basketball. It might help her stay in shape for the game. And it would give her somewhere to go after school.",
         "A teammate said she was going and asked whether Wilma wanted to walk over with her. Wilma picked up the rolled socks. The question was small enough to answer. They would go together, and she would see what the afternoon was like.",
       ],
     },
@@ -46,31 +46,31 @@ const story = {
       title: "Without the ball",
       paragraphs: [
         "The first exercise felt unfamiliar. On the court she watched other players, passing lanes, the ball. Here she had to listen for instructions and learn where to stand. She started too soon, stopped, and returned to the place she had just left.",
-        "A second attempt was not a discovery of effortless talent. It was an attempt, followed by breathing hard and waiting for the next instruction. She glanced at her teammate. They were both learning, with no useful way to pretend otherwise.",
+        "The second time she made herself wait. Her teammate was waiting too. On the bench she could spend an hour listening for someone to call her name. Here the wait was over in a breath.",
       ],
     },
     {
       role: "turning_point",
       title: "Across the line",
       paragraphs: [
-        "Later, Wilma completed a short run and slowed beyond the finish. Nothing announced itself. There was no grand certainty, no imagined crowd. But for those moments she had been inside the activity, not watching for someone to let her enter it.",
-        "She walked back beside her teammate and asked what they would do next time. Only after asking did she notice that she had said next time. The afternoon had become something she could picture repeating, without needing it to become her whole future.",
+        "Later, at the end of a short run, she slowed a few steps beyond the line and bent over, breathing hard. Her palms came to rest on her knees, just where they had been on the bench.",
+        "She walked back beside her teammate and asked what they would do next time. Only after asking did she notice that she had said next time.",
       ],
     },
     {
       role: "became",
       title: "Two possibilities",
       paragraphs: [
-        "On the way home they discussed a basketball play they still wanted to try. Wilma had not exchanged one identity for another at the edge of the track. She was carrying the old interest with her, along with a new set of instructions to remember.",
-        "She put her shoes by the chair and left them where she could reach them. The day had not proved what kind of athlete she would become. It had given her an afternoon she had taken part in, and a reason to consider another.",
+        "On the walk home they got to talking about a basketball play they still wanted to try. Wilma could see the pass crossing the court. She knew where she wanted to be when it came.",
+        "At home she rolled her socks together and tucked them into her shoes. She left the shoes by the chair, just where she could reach them.",
       ],
     },
     {
       role: "bridge",
       title: "Before a future is known",
       paragraphs: [
-        "This fictional afternoon is not the origin story of Wilma Rudolph's medals. It makes no claim about medical recovery or the power of determination. Here, a young person simply tries something she does not yet know well.",
-        "Your circumstances may be entirely different. There is no demand to find another activity, or to turn a disappointment into an achievement. This story can end with shoes beside a chair, without asking where yours will take you.",
+        "The game and the afternoon on the track are fiction. Wilma Rudolph did take up running with basketball in mind. How she felt at the end of any particular run is hers to know.",
+        "An afternoon spent trying something can be just that. There is no demand here to turn disappointment into an achievement, or to leave behind a game you still love.",
       ],
     },
   ],

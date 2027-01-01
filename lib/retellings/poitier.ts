@@ -31,7 +31,7 @@ const story = {
       title: "The other half",
       paragraphs: [
         "Then a classmate took the chair, and the passage changed. She paused where he expected her to hurry. She said a small word as though it mattered. His carefully stored next line arrived too early, and their voices collided.",
-        "He apologized, went back, collided again. Heat gathered under his collar. He knew the words; he had worked for those words. Yet here he was, holding his half of a conversation so tightly that the other half could hardly enter.",
+        "He apologized, went back, collided again. Heat gathered under his collar. He knew the words. He had worked for those words. Yet here he was, holding his half of a conversation so tightly that the other half could hardly enter.",
       ],
     },
     {
@@ -47,7 +47,7 @@ const story = {
       title: "Not yet smooth",
       paragraphs: [
         "The next attempt was slower and not especially graceful. Once he waited so long that they both laughed. Once he listened properly and forgot his answer. The pencil slipped from his script and rolled beneath the chair.",
-        "He retrieved it on his knees. The old wish returned: one clean performance, something finished enough to place before the people deciding whether he could stay. This untidy practice seemed such a small thing to offer instead.",
+        "He knelt to fish it out. Somewhere a decision would be made about his place in this class. He longed to show what he could do in one clean performance. Just now all he had to show anyone were the soles of his shoes.",
       ],
     },
     {
@@ -55,22 +55,22 @@ const story = {
       title: "An answer",
       paragraphs: [
         "They tried once more. His classmate changed the emphasis again, and this time he heard the change before reaching for his line. The answer came out quieter than he had planned. It fitted what she had actually said.",
-        "Neither of them announced that anything important had happened. She continued to the next sentence. He followed. For a little while the page lay between them like a shared object, rather than a test he had to carry alone.",
+        "She went on to the next sentence. He answered that one too. They were several lines past the mark in pencil before either of them thought to stop.",
       ],
     },
     {
       role: "became",
       title: "After class",
       paragraphs: [
-        "At the end of the evening, Sidney returned the pencil and picked up the broom. His place was still uncertain. There would be other passages, other auditions, and hours when effort did not give him the result he wanted.",
-        "Before closing his script, he left the little mark beside his partner's line. Tomorrow he might need it again. He swept around the chair, shifted it aside, and finished the patch of floor where they had been sitting.",
+        "At the end of the evening, Sidney returned the pencil. He still had no idea how long he would be allowed to stay. Before he closed his script, he looked once more at the little mark beside his partner's line.",
+        "He picked up the broom and swept around the chair. Then he moved it aside and finished the patch of floor where his excellent audience had been sitting.",
       ],
     },
     {
       role: "bridge",
       title: "What this fiction leaves",
       paragraphs: [
-        "This invented evening does not explain Sidney Poitier's career. It ends with a borrowed pencil returned and a small exchange heard differently. The uncertainty outside the rehearsal remains outside it.",
+        "Sidney Poitier recalled being given a trial place in a class. The rehearsal is invented, right down to the pencil mark. He has spent all day learning his own lines. The one he marks is hers.",
         "There is no audition hidden in reading this page, and nothing to prove afterward. You may keep the image of two people trying a passage again, or leave it here. Your own next sentence belongs to you.",
       ],
     },

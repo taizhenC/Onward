@@ -21,7 +21,7 @@ const story = {
       role: "scene",
       title: "Two Sheets",
       paragraphs: [
-        "In this imagined afternoon, Barbara has set two sheets beside each other. On one is a description of what has been observed in maize. On the other is a passage about bacteria. Her pencil rests across the narrow strip of table between them.",
+        "On this imagined afternoon, Barbara has set two sheets beside each other. On one is a description of what has been observed in maize. On the other is a passage about bacteria. Her pencil rests across the narrow strip of table between them.",
         "She reads the passages again. There is something worth comparing here. She draws a third sheet toward herself and begins a sentence that will bring the two accounts together without making them identical. For a few lines, the writing comes easily.",
       ],
     },
@@ -29,7 +29,7 @@ const story = {
       role: "dark_moment",
       title: "Too Much Said",
       paragraphs: [
-        "Then she reads the sentence aloud. It sounds assured. It also goes farther than the observations she has put beside it. The wording has crossed a distance the evidence has not. She marks the line, but does not yet strike it out.",
+        "Then she reads the sentence aloud. She likes the sound of it. Halfway through a second reading she hears the trouble. How far do the findings in maize hold true elsewhere? Her sentence makes it sound as though that question has been settled.",
         "Underneath it she writes a qualification. Now the paragraph seems to approach its point and then step backward. She can imagine a reader impatient with all this careful stopping. For a moment she is that impatient reader herself.",
       ],
     },
@@ -38,14 +38,14 @@ const story = {
       title: "Back to the Pages",
       paragraphs: [
         "She returns to the two accounts instead of producing another conclusion. What does each one actually say? She makes a short note beside the maize passage, then beside the bacterial one. The notes are plainer than the sentence she liked.",
-        "A noise outside draws her attention away. When she looks down again, the pencil has rolled into the gap between the sheets. She picks it up and puts a line through the overconfident wording. The page looks worse. The claim is smaller.",
+        "A noise outside draws her attention away. When she looks down again, the pencil has rolled onto one of the sheets. She picks it up and puts a line through the overconfident wording. The page looks worse. The claim is smaller.",
       ],
     },
     {
       role: "struggle",
       title: "A Stubborn Word",
       paragraphs: [
-        "The new version contains a possibility instead of an announcement. She tries moving the qualification to the end, where it might interrupt less. There it sounds like an afterthought. She moves it back. The paragraph is not going to become effortless merely because she keeps rearranging it.",
+        "One word turns the certainty into a possibility. She tries saving it for the end. The paragraph reads beautifully until that last moment, when the reader has to go back and reconsider the whole thing. She moves it up a line. Then up another.",
         "Her hand is tired. She puts the pencil down and rereads without changing anything. The comparison still interests her. The uncertain part still matters. Removing either would make a smoother paragraph about something other than the question she came to examine.",
       ],
     },
@@ -53,8 +53,8 @@ const story = {
       role: "turning_point",
       title: "A Different Ending",
       paragraphs: [
-        "She begins again beneath the crossed-out lines. This time she lets the limit arrive early. The reader will know what has not been established before being asked to consider the relationship. She does not have to conceal the distance between those things.",
-        "The sentence ends sooner. Barbara follows it with the comparison she can actually make. There is no sudden new result on the desk. Only the same observations, placed in a different order, and a question no longer dressed as its own answer.",
+        "She begins again beneath the crossed-out lines. First she sets down the limit. The work in maize alone cannot tell her how general the findings are. She puts a period there.",
+        "Now there is a whole sentence to spare for what caught her attention in the first place. Could there be a connection with the work on bacteria? She reads both sentences aloud. This time she can hear the question.",
       ],
     },
     {
@@ -62,15 +62,15 @@ const story = {
       title: "For Another Reading",
       paragraphs: [
         "By the time she gathers the pages, the discarded versions make a small untidy pile. She keeps them beneath the new draft. Tomorrow she may need to see why a phrase was changed, or discover that the plainer version needs work too.",
-        "She leaves the two source passages together. The comparison remains worth making. What it might lead to is not something she can settle by adding a stronger adjective tonight. She clears enough space on the table to read the pages again.",
+        "She leaves the two source passages side by side, the pencil laid across the gap again. What the comparison might lead to is more than she can settle by adding a stronger adjective tonight.",
       ],
     },
     {
       role: "bridge",
       title: "Still Open",
       paragraphs: [
-        "This drafting afternoon is invented. Barbara McClintock's published qualification is real; the frustration and small satisfaction around these fictional pages are not testimony about her private life. No later prize supplies the missing answer to this particular scene.",
-        "The story ends with a question still available to thought. Perhaps that is an interesting place to stop, perhaps an uncomfortable one. Your own unanswered questions do not have to resemble a scientist's paper to remain part of your life.",
+        "The caution in Barbara McClintock's published paper is real. The discarded drafts, the frustration and the sound of her reading the sentences aloud belong to this fiction.",
+        "There can be relief in finding words for a question you've lived with for some time. Even if an answer is still a long way off, the words may be worth keeping.",
       ],
     },
   ],

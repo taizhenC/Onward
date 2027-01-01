@@ -23,7 +23,7 @@ const story = {
       role: "scene",
       title: "The Invitation",
       paragraphs: [
-        "In this imagined evening, Jesse has a letter open on the table. Its writer would like him to make an appearance. The first paragraph describes his victories in generous detail. His name looks very large in the little space above the proposed arrangements.",
+        "On this imagined evening, Jesse has a letter open on the table. Its writer would like him to make an appearance. The first paragraph describes his victories in generous detail. His name looks very large in the little space above the proposed arrangements.",
         "He reads those arrangements twice. There is a place, a rough idea of the program, an expression of enthusiasm. He turns the page over, looking for the part about travel. The back is blank except for a faint impression of the typing.",
       ],
     },
@@ -32,7 +32,7 @@ const story = {
       title: "What the Praise Leaves Out",
       paragraphs: [
         "It would be pleasant to answer yes and have the matter settled. There is work in the offer, perhaps money, perhaps another useful acquaintance. He has learned that a famous name can travel ahead of a person without carrying that person's fare.",
-        "The praise is not the problem. The unanswered questions are. Yet after a paragraph about Olympic victories, asking where he will sleep or when he will be paid feels like bringing a small, awkward parcel into a room arranged for celebration.",
+        "He likes reading what the writer has to say about the Olympics. But how does a man go from being celebrated for those races to asking, in the very next breath, where he will sleep and when he will be paid?",
       ],
     },
     {
@@ -48,7 +48,7 @@ const story = {
       title: "Reading It Back",
       paragraphs: [
         "Read together, the questions sound abrupt to him. He starts explaining why they matter, then finds himself composing a defense of having ordinary expenses. The explanation grows longer than the questions. He stops before the ink reaches the bottom of the sheet.",
-        "He cannot make an uncertain offer secure by finding the perfect tone. The writer may have practical answers, or may still need to work them out. Jesse looks at the first letter again. An invitation is there. An agreement is not yet there.",
+        "He looks again at the blank back of the invitation. Perhaps the writer has all the answers and simply left them out. Perhaps the arrangements are still being worked out. Nothing Jesse can add to his letter will tell him which.",
       ],
     },
     {
@@ -56,7 +56,7 @@ const story = {
       title: "Three Clear Questions",
       paragraphs: [
         "On a second sheet, he keeps the thanks and removes the defense. He asks what the payment would be, how travel would be covered and what schedule the appearance would require. He leaves enough space between the questions to read each one plainly.",
-        "There is nothing triumphant about the new letter. It is shorter. The signature at the bottom belongs to the same person praised in the invitation, but the lines above it concern the person who would actually have to make the trip.",
+        "He reads the new letter through. His questions take up less room than the account of his victories in the invitation. There is plenty of space left for his name.",
       ],
     },
     {
@@ -64,15 +64,15 @@ const story = {
       title: "No Answer Yet",
       paragraphs: [
         "He addresses the envelope and takes it out to post. For a moment, with the letter still in his hand, he considers whether another sentence would make it warmer. Then he lets it go. Whoever reads it will have something specific to answer.",
-        "Back at the table, he keeps the invitation rather than treating the work as settled. The evening has produced no fee, no booking and no guarantee. It has produced a reply that does not require him to vanish behind the achievements in its opening paragraph.",
+        "Back at the table, he turns the invitation over out of habit. The same faint marks of the type show through. He sets it aside. The fee and the trip are still open questions, and so is his answer.",
       ],
     },
     {
       role: "bridge",
       title: "Beyond the Introduction",
       paragraphs: [
-        "This letter and its small ending are fiction, not a discovered exchange from Jesse Owens's life. His real achievements did coexist with difficult work and financial circumstances. An invented moment of clarity does not cancel that history.",
-        "The envelope in this story carries practical questions, not a promise that asking will secure an answer. You may recognize something in the distance between being admired and being provided for, without having to make his circumstances stand for yours.",
+        "The invitation and reply are fiction. Jesse Owens's financial difficulties were real. We leave the letter in the mail, with no way of knowing what the writer might offer.",
+        "Praise for your work can mean a great deal. So can knowing who will pay the fare home.",
       ],
     },
   ],

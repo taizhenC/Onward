@@ -30,7 +30,7 @@ const story = {
       role: "dark_moment",
       title: "A gap with people in it",
       paragraphs: [
-        "He wanted, briefly, to be asked something already settled. There were so many settled things to point to: arrangements made, responsibilities shared, places marked. Yet the volunteer's question opened a gap no amount of completed work could fill by itself.",
+        "He wanted, briefly, to be asked something already settled. He could have taken the volunteer straight to her meeting place. But anyone depending on him for directions would have to find him first.",
         "He pictured a person standing among strangers, holding the name of a group that everyone else appeared to understand. On the plan, the missing instruction was a little white space. For that person it would be the entire difficulty of the morning.",
       ],
     },
@@ -39,7 +39,7 @@ const story = {
       title: "Who knows this part?",
       paragraphs: [
         "Bayard asked the volunteer how she would handle it. She suggested a place where people could ask without first knowing whom to ask. A table, perhaps, with someone who could contact the representatives of the different groups.",
-        "They brought over two people who knew the arrival arrangements. The problem became less tidy as they talked. A table would need a sign. The person behind it would need information that was not yet all in one place. They began there.",
+        "They brought over two people who knew the arrival arrangements. A table would need a sign. The person behind it would need a list of the groups and their meeting places. Between them they had the information. Now they had to get it all onto one sheet of paper.",
       ],
     },
     {
@@ -47,15 +47,15 @@ const story = {
       title: "Working out the ordinary",
       paragraphs: [
         "One suggested location was easy to see but too close to the busiest route. Another was quieter and almost invisible. They carried the table a short distance, stood back, and carried it again. The volunteer kept the unfinished sign under one arm.",
-        "Bayard checked an arrival note while someone else fetched the remaining information. He could not keep every other arrangement in view at once. He had to let colleagues take their portions of the morning beyond the reach of his own eyes.",
+        "Bayard checked his arrival notes while a colleague went to fetch the rest. For a few minutes, as the list took shape, he lost track of what was happening at the other tables.",
       ],
     },
     {
       role: "turning_point",
       title: "The first question",
       paragraphs: [
-        "Before they had finished, someone approached to ask where a particular group was meeting. The volunteer consulted the new list and turned to a representative beside her. Between them, they could point the person toward the right place.",
-        "Bayard had been standing close enough to answer, but the question had not needed to come through him. He watched the visitor walk away. The plan had become a little more useful because it now contained other people's knowledge where his had stopped.",
+        "The sign was still under the volunteer's arm when someone came up to ask where a group was meeting. She found the name on the list and checked the place with the representative beside her. They pointed the way.",
+        "Bayard had been standing close enough to hear every word. He watched the visitor set off in the right direction. Nobody had needed to find him first.",
       ],
     },
     {
@@ -63,15 +63,15 @@ const story = {
       title: "Leave room at the table",
       paragraphs: [
         "They fixed the sign in place. The volunteer asked for a spare pencil, and Bayard found one among his papers. The table looked ordinary. Anyone passing might have assumed it had always been part of the arrangements.",
-        "There would be more questions, including questions this table could not answer. He left its workers room to work and went toward the next task. Behind him, somebody pulled up another chair. The morning continued in more hands than his.",
+        "Bayard went on to the next task. Behind him he heard somebody pull up another chair.",
       ],
     },
     {
       role: "bridge",
       title: "One table, not the whole work",
       paragraphs: [
-        "This imagined scene cannot stand in for the history, stakes or collective labor of the March on Washington. Its smaller subject is a plan becoming useful to one more person, through a question its organizer had not anticipated.",
-        "Your responsibilities are your own, and this fiction sets no measure for carrying them. You may leave the table with its volunteers. Nothing here asks you to organize the whole morning before you are allowed to pause.",
+        "Bayard Rustin worked with many people to organize the March on Washington. The table, the volunteer and the visitor are invented. The work of the movement went on long after the march.",
+        "Perhaps you know the wish to be asked, just once, about something already settled. There is a moment here when a question comes within earshot and someone else knows the answer.",
       ],
     },
   ],

@@ -23,7 +23,7 @@ const story = {
       role: "scene",
       title: "On the Coverlet",
       paragraphs: [
-        "In this imagined room, Astrid has laid a small coat beside an open bag. She has already folded it once. Now she unfolds it to check the pocket, although she knows what is inside: nothing but a seam that has begun to come loose.",
+        "In this imagined room, Astrid has laid a small coat beside an open bag. She has already folded it once. Now she unfolds it to check the pocket. There is nothing in it but a seam that has begun to come loose.",
         "Her son sits nearby, arranging two socks so their toes point in the same direction. He has made a task out of it. Astrid gives him another pair. Together they are preparing his things for the journey to her parents.",
       ],
     },
@@ -40,14 +40,14 @@ const story = {
       title: "A Small Repair",
       paragraphs: [
         "She finds a needle and begins closing the loose pocket. This is something she can finish before they leave. Her son watches the thread move. When he reaches toward it, she puts the needle down and shows him the little opening with her finger.",
-        "He loses interest before the seam is mended. She keeps sewing, then stops with the last stitch waiting. The pocket will hold. She does not need to make every stitch disappear before the coat can go into the bag.",
+        "He loses interest before the seam is mended. Astrid finishes the last stitch, ties off the thread and puts the needle safely out of reach. One stitch shows. She rubs it once with her thumb, then lays the coat in the bag.",
       ],
     },
     {
       role: "struggle",
       title: "The Wrong Order",
       paragraphs: [
-        "He takes a shirt out. She puts it back. He takes it out again, annoyed now, and she nearly tells him they have no time. But time is precisely what the room seems full of: the journey still ahead, the days after it, the minutes she keeps rearranging.",
+        "She puts the shirt back over the coat. He takes it out. She puts it back. He takes it out again, annoyed now, and she nearly tells him they have no time. Yet the room seems full of it. The journey ahead, the days after it, these few minutes she keeps rearranging.",
         "She sits on the floor beside the bag. For a little while neither of them packs. His socks have become separated. One lies beneath the chair, just beyond her hand. She leaves it there until he goes to fetch it.",
       ],
     },
@@ -56,23 +56,23 @@ const story = {
       title: "His Part of the Bag",
       paragraphs: [
         "When he returns, she holds the bag open instead of taking the sock. He places it inside. Then its partner. She asks which shirt he wants on top. He chooses the one she has been moving, and she leaves it where he puts it.",
-        "This does not explain the move to him or make him pleased about it. It only changes the last few minutes of packing. Astrid no longer has to complete the entire task while he watches his things disappear.",
+        "Until now, he has been watching his things disappear into the bag. Astrid keeps her hands on the handles while he smooths the shirt. The sleeves stick out a little. She waits.",
       ],
     },
     {
       role: "became",
       title: "Not Everything Alone",
       paragraphs: [
-        "She writes a short note for her parents about the things in the bag. Beside the coat, she mentions the repaired pocket. There are other things she will have to tell them in person, and things all of them will learn only by caring for him.",
-        "She fastens the bag. Her son has gone back to the chair, and she does not summon him into an embrace to make the afternoon end neatly. She puts the needle away, checks that it is safely out of reach, and sits beside him.",
+        "She writes a short note to her parents. When she comes to the coat, she mentions the mended pocket. There are other things to tell them in person, and things they will all learn only by caring for him.",
+        "She tucks in the ends of the sleeves and fastens the bag. Her son has gone back to the chair. For the first time all afternoon there is nothing left to arrange. She goes over and sits down beside him.",
       ],
     },
     {
       role: "bridge",
       title: "Without a Neat Ending",
       paragraphs: [
-        "The bag and the quiet beside the chair belong to this fiction, not to Astrid Lindgren's remembered life. A child's actual experience cannot be supplied by an invented tender ending, and this story does not try to erase the difficulty of changing care.",
-        "It leaves room for help and sadness without making either one cancel the other. Your own relationships may be very different. Nothing about this imagined afternoon tells you what arrangements or feelings should be yours.",
+        "The bag, the shirt and the quiet beside the chair belong to this fiction. The record of the change in Lars's care cannot tell us what those minutes might have felt like to him.",
+        "You can be grateful for the hands that will help and sad about the days apart. In this room, there is still a little time to sit together.",
       ],
     },
   ],

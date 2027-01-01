@@ -46,32 +46,32 @@ const story = {
       role: "struggle",
       title: "Not enough hours",
       paragraphs: [
-        "Over the following days, more washing arrived. This brought money and also wet cuffs, tired hands and calculations about daylight. Some evenings his leaf drawing advanced by hardly a line. Work was help, but it was still work; an overflowing basket did not create another hour.",
-        "When an invitation to share a meal came, he nearly answered that he was busy. He was busy. He was also hungry. He stood with a shirt half folded, unable to find a reply that made him entirely independent and allowed him to accept the invitation.",
+        "Over the following days, more washing arrived. This brought money and also wet cuffs, tired hands and calculations about daylight. Some evenings his leaf drawing advanced by hardly a line. An overflowing basket did not create another hour.",
+        "When an invitation to share a meal came, he nearly answered that he was busy. He was busy. He was also hungry. He stood with a shirt half folded, one sleeve across the other, trying to find a way to say yes.",
       ],
     },
     {
       role: "turning_point",
       title: "Another chair",
       paragraphs: [
-        "At the table, nobody required the reply he had been trying to compose. Someone moved a chair. Someone asked what he was drawing. He described the troublesome leaf, then caught himself explaining its curved edge with his hands while the food passed toward him.",
-        "Nothing about the meal cancelled his bills. Yet for that hour he was not delivering a complete account of his need. He was eating, and talking about something he had noticed. When he thanked his hosts, the words did not have to do every possible job.",
+        "At the table, someone moved a chair. Someone asked what he was drawing. George started to describe the leaf. By the time the food reached him, he had both hands in the air, one curved over the other.",
+        "He had given so much thought to how he might explain his hunger. What took him half the meal to explain was the way one edge of a leaf turned back on itself.",
       ],
     },
     {
       role: "became",
       title: "The unfinished leaf",
       paragraphs: [
-        "The next morning there was laundry again. George sorted it, leaving space on the line for the heavier pieces. He also left the drawing where he could reach it. Its unfinished edge no longer looked quite so much like an accusation about the previous evening.",
-        "He worked on the curve before going out. Later, when the student passed with another customer's bundle, George took it and asked after him. There was washing to return, another conversation to have, and help from more than one direction. He remained part of all of it.",
+        "The next morning there was laundry again. George sorted it, leaving space on the line for the heavier pieces. Indoors, he drew the paper out from under the book. He traced the curve in the air once, as he had at supper, then tried it with the pencil.",
+        "Later, the student who had read his list came by with another customer's bundle. George took it and asked how he was getting on. There was time for an answer before George went back to the washing.",
       ],
     },
     {
       role: "bridge",
       title: "Still his hands",
       paragraphs: [
-        "The leaf and the shared meal belong to this fiction, not to Carver's surviving recollections. His account does name help from other people. Our invented ending stays small: a student can receive something he needs without vanishing from the life he is working to build.",
-        "Your situation is not a version of his, and this story cannot promise that support will arrive. It makes no debt out of your difficulties. If the image offers anything, it is room at a table where needing food does not require explaining your whole worth.",
+        "George Washington Carver recalled the help he received from faculty, students and townspeople. The chair, the meal and the leaf are inventions. For one evening in this story, we get to see what else those tired hands could do.",
+        "If the words for asking are hard to find, perhaps that chair can be yours for a moment. There is a place at this table where you can come hungry and talk about a leaf.",
       ],
     },
   ],

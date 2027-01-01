@@ -31,15 +31,15 @@ const story = {
       role: "dark_moment",
       title: "Work, whether or not",
       paragraphs: [
-        "She needed the book to become something that could leave her desk. Money was one reason. Having a task with an edge to it was another, though lately that edge kept moving away. Separation did not arrange itself neatly around the hours available for writing.",
-        "She read the paragraph aloud under her breath. It sounded like a person explaining a train journey they had not enjoyed. She crossed out a sentence and briefly disliked the page less. Then she looked at the large white space where the sentence had been.",
+        "Money was one reason she needed to finish the book. Another was the prospect of coming to the end of something. Since the separation, even a morning set aside for writing could fill up with other troubles before she had put down a word.",
+        "She read the paragraph under her breath. It sounded like a person explaining a train journey they had not enjoyed. She crossed out a sentence and briefly disliked the page less. Then she read the two sentences on either side of it. They barely spoke to each other.",
       ],
     },
     {
       role: "response",
       title: "Something already begun",
       paragraphs: [
-        "The earlier story offered a few things that still held: a journey, a mystery, people with reasons not to tell the truth. She returned to those pieces. She did not need to admire every one of them to notice which had a useful place in the book.",
+        "She had already told a shorter version of this story. There was the journey, the mystery, a number of people with excellent reasons to keep quiet. Which of them, she wondered, could keep it up for a whole book?",
         "For this morning, she gave herself a smaller piece of work. One character had to enter a room and discover something missing. She wrote the doorway first. Her daughter came over with a drawing just as she reached the room, and Agatha put down the pencil.",
       ],
     },
@@ -48,7 +48,7 @@ const story = {
       title: "Two things on the table",
       paragraphs: [
         "The drawing required attention to an animal whose identity was not immediately clear. Agatha asked about its ears. An explanation followed, along with an addition to the picture. By the time she returned to the room in her book, she had misplaced its furniture in her mind.",
-        "She began the passage again. Later she would have to stop for something else; no perfect stretch of silence was being held in reserve. On the table, the child's drawing and the unfinished page lay side by side. Neither was improved by her irritation with the other.",
+        "She began the passage again. On the table, the child's drawing and the unfinished page lay side by side. Neither was improved by her irritation with the other.",
       ],
     },
     {
@@ -56,7 +56,7 @@ const story = {
       title: "A workable passage",
       paragraphs: [
         "Toward the end of the morning, the character finally crossed the room. The missing object mattered. Agatha read the passage and found a sentence to shorten, then another to leave alone. She had not discovered a sudden affection for the whole book. The passage simply worked.",
-        "She numbered the page and placed it with the others. There were still decisions ahead, and probably more sentences to remove. For now, she could close the notebook without treating its contents as either a triumph or proof that she should never have opened it.",
+        "She numbered the page and placed it with the others. Tomorrow she might cross out half of it. For today, at least, the character was on the right side of the door.",
       ],
     },
     {
@@ -64,15 +64,15 @@ const story = {
       title: "Not a love letter",
       paragraphs: [
         "In the ending we imagine, the completed manuscript makes an uneven stack. Agatha taps its edges against the desk. A few pages persist in sticking out. She straightens them, checks the order and ties the bundle without the satisfaction she once expected completion to bring.",
-        "It is nevertheless ready to leave this particular table. Her dislike has not prevented that, and finishing has not required her to retract it. After moving the bundle aside, she finds the old drawing underneath. She gives the animal's improbable ears another look before putting it somewhere safe.",
+        "Under the bundle she finds the old drawing. She gives the animal's improbable ears another look. The manuscript is ready to leave her desk. The drawing she keeps.",
       ],
     },
     {
       role: "bridge",
       title: "No required applause",
       paragraphs: [
-        "These scenes are fiction. Christie's actual continuing dislike of this novel leaves room for a less tidy ending than the usual story of restored inspiration. A completed book need not become a beloved book. A difficult season need not become useful in retrospect.",
-        "Your work and your responsibilities may be very different. Nothing here asks you to keep producing through distress. It offers only an ending without compulsory gratitude: something can be finished while your feelings remain complicated, and those feelings do not have to be edited into applause.",
+        "The garden mornings and the drawing are fiction. Agatha Christie's lasting dislike of the novel is on record. She finished it, and she went on disliking it.",
+        "Whatever is waiting on your desk, this story asks no more work of you. There can be relief in finishing, and there can be relief in putting the pencil down for the day.",
       ],
     },
   ],

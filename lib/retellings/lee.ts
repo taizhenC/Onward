@@ -21,7 +21,7 @@ const story = {
       role: "scene",
       title: "The Last Card",
       paragraphs: [
-        "In this imagined afternoon, Frances has reached the bottom of a stack of catalogue cards. Beyond the table, books stand in uneven rows. Some lean against their neighbors; others wait in short piles for space. She draws the last volume toward her and opens its worn cover.",
+        "On this imagined afternoon, Frances has reached the bottom of a stack of catalogue cards. Beyond the table, books stand in uneven rows. Some lean against their neighbors. Others wait in short piles for space. She draws the last volume toward her and opens its worn cover.",
         "The title is there. The author's name is not. She turns another page, then another, as though the missing name might have wandered deeper into the book. On the card, beneath the title, she has left a clean white space.",
       ],
     },
@@ -29,7 +29,7 @@ const story = {
       role: "dark_moment",
       title: "An Uncomfortable Blank",
       paragraphs: [
-        "She puts that card aside. It lands beside a list of things the collection still needs: another shelf, more checking, books not yet found. The list makes the room seem smaller. All afternoon she has been handling what is here; now she can see only what is absent.",
+        "She puts the card aside. It lands beside a list of things the collection still needs. Another shelf. More checking. Books she has yet to find. All afternoon she has been handling what is here. Now she can see only what is missing.",
         "She had wanted to make something useful. In the little silence before she reaches for her pencil again, useful begins to sound embarrassingly ambitious. Perhaps the whole collection ought to wait until she can introduce it without so many qualifications.",
       ],
     },
@@ -38,7 +38,7 @@ const story = {
       title: "One More Search",
       paragraphs: [
         "Frances opens the book again. She checks the edges of its first pages, lifts a folded leaf, looks beneath a loose piece of paper. Nothing. She can keep searching this same volume, or she can admit that it has not supplied an answer.",
-        "An assistant comes to the table with two books balanced against a sleeve. Where should these go? Frances almost says to leave everything for now. Instead, she clears a place beside her. They compare the titles with the cards already finished.",
+        "An assistant comes to the table with two books tucked under one arm. Where should these go? Frances almost says to leave everything for now. Instead, she clears a place beside her. They compare the titles with the cards already finished.",
       ],
     },
     {
@@ -46,7 +46,7 @@ const story = {
       title: "What the Card Can Say",
       paragraphs: [
         "The assistant reaches the incomplete entry and stops. Frances explains the missing author, then begins explaining the other gaps, too. There are more explanations than the small card has room for. She hears herself describing a much larger institution than this table can hold.",
-        "The assistant waits, one finger keeping their place in the stack. The book is still open between them. Whatever it lacks, its title is legible. Its pages can be read. The unfinished card does not make the volume disappear.",
+        "The assistant waits, one finger keeping their place in the stack. Between them the book lies open at the title page. Frances reads the title again. At least she knows what to put on the first line.",
       ],
     },
     {
@@ -54,7 +54,7 @@ const story = {
       title: "A Useful Description",
       paragraphs: [
         "Frances takes a fresh card. She copies what she can establish and writes that the author remains unidentified. The line feels less elegant than a name would have felt. It is also something another person can understand without having to ask her.",
-        "They find a place for the volume. The assistant reads back the shelf reference while Frances checks it. For a moment there is no larger plan to defend, only a book and a way of finding it again.",
+        "They find a place for the volume. The assistant reads the shelf reference aloud while Frances follows along on the card. She checks the number against the shelf, then slips the card into the stack.",
       ],
     },
     {
@@ -62,15 +62,15 @@ const story = {
       title: "Before Leaving",
       paragraphs: [
         "Before she leaves, Frances puts the unfinished list in a folder. She does not throw it away. Those tasks belong to the collection too, but they need not sit on top of every completed card. Tomorrow someone can begin where today's work stopped.",
-        "At the door, she looks back at the shelves. There is room for more books. There are also books already there. She leaves the catalogue on the table where the next pair of hands can reach it.",
+        "At the door, she looks back at the shelves. She can pick out the worn spine of that last volume from here. Someone coming into this room for the first time could find it too. She has left the catalogue on the table.",
       ],
     },
     {
       role: "bridge",
       title: "The Book Remains",
       paragraphs: [
-        "This small ending belongs to fiction, not to a recovered afternoon in Frances Glessner Lee's life. The real gift does not verify the missing card, the assistant or the doubt we have imagined around them.",
-        "The story leaves a book available and a question unanswered. You may find company in that unfinished shelf, or no resemblance at all. Neither response requires you to turn your own work into a lesson.",
+        "Frances Glessner Lee gave a library of a thousand volumes. The book with no author named, the assistant and the afternoon they spent on a catalogue entry are inventions.",
+        "There can be a long way to go on a piece of work you care about. For now there is a short way from a card on the table to a book on the shelf. Anyone who wants to read it can begin.",
       ],
     },
   ],

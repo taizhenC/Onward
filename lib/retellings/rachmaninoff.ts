@@ -32,31 +32,31 @@ const story = {
       role: "dark_moment",
       title: "What to promise",
       paragraphs: [
-        "The letter began briskly. Too briskly. Reading it back, he found a confident composer who appeared to know when the work would be ready. He could not recognize that person at the desk. He drew a line through the promise.",
-        "The next beginning was an apology that grew until it crowded out the request. He stopped again. Outside the room, ordinary sounds continued without waiting for him to become either confident or eloquent. He felt stranded between the two spoiled beginnings.",
+        "The letter began briskly. Too briskly. Reading it back, he found a confident composer who appeared to know when the opera would be ready. He could not recognize that person at the desk. He drew a line through the promise.",
+        "The next beginning was an apology that grew until it crowded out the request. By the time he stopped, he had filled most of a page without asking for the one thing he wanted.",
       ],
     },
     {
       role: "response",
       title: "The smaller question",
       paragraphs: [
-        "He turned the letter over and wrote down only what he was asking for: more time with the text. Not forgiveness for every empty measure. Not agreement that the work would be good. Time, if the other person could spare it.",
-        "He added the part he would rather leave out. The answer might be no. The text belonged to someone who had plans of his own. A request that made room for refusal looked smaller on the paper, but also more possible to send.",
+        "He turned the letter over. Could he keep the text of the opera a little longer? The question took up barely a line.",
+        "Then came the part he would rather leave out. The man who had let him have the libretto had plans of his own. If he couldn't wait, Sergei could send it back. He left a space after that sentence.",
       ],
     },
     {
       role: "struggle",
       title: "The troublesome measure",
       paragraphs: [
-        "Before copying the letter, Sergei returned to the music. He played the phrase and tried a different ending. The new version turned a corner only to find another blank wall. He rubbed out a note so thoroughly that the paper grew rough.",
-        "For a moment he considered putting the letter away until he had something better to report. That would make the afternoon simpler: no request, no reply, no visible uncertainty. He set both hands in his lap and heard the unfinished phrase stop.",
+        "Before copying the letter, Sergei returned to the music. He played the phrase and tried a different ending. Once more he came to a stop in the same measure. He rubbed out a note so thoroughly that the paper grew rough.",
+        "He could put the letter away until he had something better to report. He set both hands in his lap. He had been waiting all afternoon for a few notes to save him the trouble of asking.",
       ],
     },
     {
       role: "turning_point",
       title: "Nothing added",
       paragraphs: [
-        "When he returned to the letter, he did not improve the promise. There was no promise left to improve. He copied the request, its limit, and the possibility of sending the text back. Then he signed his name beneath what he actually knew.",
+        "When he went back to the letter, he copied the question and the offer to return the libretto. The long apology stayed on the other sheet, with the promise he had crossed out. Beneath the two short sentences he signed his name.",
         "The music had not changed during those minutes. The page still ended too soon. But he no longer needed to finish it in order to tell someone where he stood. He folded the letter before he could add another sweeping assurance.",
       ],
     },
@@ -64,7 +64,7 @@ const story = {
       role: "became",
       title: "Room on the desk",
       paragraphs: [
-        "He placed the folded paper near the door. A reply would come on its own schedule, and permission, if it came, would not supply the missing notes. The request had done only the work a request could do.",
+        "He placed the folded letter near the door. A reply would come in its own time. Even with permission to keep the libretto, he would still have to find somewhere for the phrase to go.",
         "Back at the desk, he laid a clean sheet beside the unfinished one. He did not conceal the rubbed patch or copy the phrase into a more impressive form. When the room began to dim, he lowered the lamp toward the work as it was.",
       ],
     },
@@ -72,7 +72,7 @@ const story = {
       role: "bridge",
       title: "No promised concerto",
       paragraphs: [
-        "This imagined afternoon is not an account of how Rachmaninoff recovered, nor an explanation of any completed composition. It leaves a letter ready to send and a piece of music still incomplete.",
+        "Sergei Rachmaninoff did ask for more time with an opera libretto. The drafts, the rubbed patch on the music and this afternoon at the desk are imagined. They tell us nothing about how he came to finish any particular piece.",
         "Your unfinished things need not resemble his. Nothing in this fiction requires a breakthrough from you. If the folded letter is enough company for now, the rest of the page can remain open.",
       ],
     },

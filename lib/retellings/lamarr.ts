@@ -25,23 +25,23 @@ const story = {
       title: "The cleared corner",
       paragraphs: [
         "Hedy had cleared a corner of the desk for the papers, moving everything else into a less convincing arrangement along the far edge. A pen lay ready beside them. She wanted the business finished properly, not merely shifted from one pile to another until it became urgent again.",
-        "The invention existed in descriptions and drawings, in the problem she and her collaborator had worked on. These papers were part of that work too, though they offered none of its pleasure. She read the instructions once, then returned to the first line and read more slowly.",
+        "In the drawings, a transmitter and a receiver could change frequencies together. She liked following the changes, seeing how the two would keep in step. Her eyes wandered back to the drawings twice before she got through the first page of instructions.",
       ],
     },
     {
       role: "dark_moment",
       title: "Before the deadline",
       paragraphs: [
-        "The warning was plain enough. If the required steps were not completed in time, the application could be lost. A deadline did not care whether the missing thing was an idea or a signature. She placed a finger beneath the relevant sentence and held it there.",
-        "She disliked how much power a thin page could acquire. The work felt larger than this, but feeling that did not excuse anything on the form. She could keep returning to the drawings, where the problem was interesting, or attend to what had to move next.",
+        "The warning from the attorneys was plain enough. Without the affidavit and the payment in time, the patent application could be lost. Hedy put a finger under the sentence about the deadline.",
+        "She had to read it again. There was so much work in the drawings, hers and her collaborator's. It was a disagreeable surprise to find how much of it could hang on getting a piece of paper from one desk to another.",
       ],
     },
     {
       role: "response",
       title: "Ready to send",
       paragraphs: [
-        "In the scene we imagine, she signed, checked the accompanying payment and arranged the pages in their envelope. The work would travel through other hands before reaching its destination. She could do her part of the sequence; she could not be every person in it.",
-        "With the envelope ready, she moved the pen away and allowed the cleared corner to become ordinary desk again. There were other things waiting for attention. She felt the small relief of a finished errand, the kind that seldom seems important until it returns unfinished.",
+        "In the scene we imagine, she signed the form, checked the payment and slipped both into an envelope. Several people would have to handle the papers before the business was finished. For now she could put the pen away.",
+        "She let the other things on the desk spread back into the cleared corner. It was a relief to have the space again.",
       ],
     },
     {
@@ -49,31 +49,31 @@ const story = {
       title: "One name, two forms",
       paragraphs: [
         "Then came the mismatch. The name used for the signature did not agree with the name on the application. Another correctly signed form was needed. Hedy read the message twice, the second time looking for some larger complication hidden behind the plain explanation.",
-        "There was no larger explanation to be found there. There was another form. She set it on the same corner of the desk and felt a flash of irritation at the pen, an object which had done nothing wrong. This time she left it capped until she had checked the name.",
+        "She cleared the corner again. For a moment she felt a quite unreasonable irritation with the pen. She left it capped.",
       ],
     },
     {
       role: "turning_point",
       title: "Line by line",
       paragraphs: [
-        "She placed the papers beside each other. It was an unglamorous kind of attention, comparing one line with another instead of imagining a system at work. She slowed down where she wanted to hurry, then signed the new form and looked at it once more.",
-        "The correspondence would continue elsewhere. The correction would need handling and forwarding by the people doing that work. For this invented moment, her part was complete. She set the pen down without announcing to herself that every obstacle had now been removed.",
+        "Hedy put the new form beside the application. Her finger went along the name on the application, letter by letter. It felt peculiar to read her own name so slowly. Then she uncapped the pen.",
+        "She signed, laid the pen down and compared the two lines once more. They matched. Now the papers could go back to the attorneys.",
       ],
     },
     {
       role: "became",
       title: "A place in the file",
       paragraphs: [
-        "The real record later contains a granted patent naming both inventors. In our imagined closing scene, Hedy opens a folder and puts the completed document with the earlier papers. The untidy sequence remains there: the request, the mismatch, the correction, the work of several people.",
-        "The document cannot say how the proposed system will be used, or whether it will be used. It records something narrower. She runs a hand over the folder to flatten it, then leaves it where she can find it again. The desk is not entirely clear, but this part has a place.",
+        "The patent was later granted in both inventors' names. In our imagined closing scene, Hedy slips the patent into a folder with the earlier papers. The request, the mismatch and the correction are all still there.",
+        "The patent leaves open the question of whether anyone will use the system. Hedy runs a hand over the folder to flatten it, then leaves it where she can find it again. The desk is still crowded, but this part has a place.",
       ],
     },
     {
       role: "bridge",
       title: "A small correction",
       paragraphs: [
-        "The desk scenes and their feelings are fiction, not facts extracted from an attorney's letter. They give an ordinary shape to a documented correction without turning it into a secret account of Hedy Lamarr's character, or proof that persistence brings public recognition.",
-        "Your unfinished business may have quite different stakes. This story makes no promise about its outcome. It ends with something smaller than triumph: a mistake can need attention without becoming an explanation of the whole person whose name appears on the page.",
+        "Hedy Lamarr's attorneys reported a mismatch and a correction. The crowded desk, the delay in uncapping the pen and the feelings we gave her are fiction.",
+        "It can be wearying to start over on a task you thought was done. There's a little relief in knowing just how far this correction goes. It ends at the edge of the page.",
       ],
     },
   ],

@@ -31,22 +31,22 @@ const story = {
       title: "The missing room",
       paragraphs: [
         "By the third paragraph he was explaining an explanation. The words were accurate enough, but the program itself seemed to have slipped out between them. There was no room in this version for a child taking time to name a feeling.",
-        "He stopped midway through a sentence and looked at the crowded page. In trying to give the work a sufficiently important description, he had made it difficult to recognize. His colleague waited, without attempting to finish the thought for him.",
+        "He stopped halfway through a sentence. Across the table his colleague waited for him to finish it. Fred followed one arrow down the page and another all the way back up.",
       ],
     },
     {
       role: "response",
       title: "One ordinary moment",
       paragraphs: [
-        "Fred turned the large sheet face down. He began again with a made-up child who had built something, knocked it over, and become angry. No grand example. Just a small person beside a heap of pieces, with a feeling larger than the heap.",
-        "He described the space a program might make for that moment. The colleague leaned forward to ask how long such a scene would take. Fred considered the question instead of rushing past it. The conversation finally had something they could both picture.",
+        "Fred turned the large sheet face down. He began again with a made-up child who had built a tower of blocks, knocked it over and become angry. Just a small person beside a heap of pieces, with a feeling larger than the heap.",
+        "His colleague leaned forward to ask how long such a scene would take. Fred considered. How long had it taken to build the tower? How long would the child want to sit beside the pieces?",
       ],
     },
     {
       role: "struggle",
       title: "More than a scene",
       paragraphs: [
-        "An example was not a budget, and a clear explanation was not a decision. He still had practical things to say about making the program. When he reached for them, the old tangle of notes tempted him back into reading every line.",
+        "There was still the matter of money. He had to explain what went into making a program every day. As soon as he turned the sheet over, he had the urge to read out every last line.",
         "He tried the opening again, then the part about the daily work. He forgot a point, retrieved it, and discovered that another point could wait. The smaller card acquired several words with a great deal of white space around them.",
       ],
     },
@@ -54,15 +54,15 @@ const story = {
       role: "turning_point",
       title: "The question underneath",
       paragraphs: [
-        "His colleague asked what he most wanted a listener to understand. Fred looked past the card. He pictured the invented child again, still by the scattered pieces. The scene had no dramatic rescue, only someone taking the feeling seriously enough to stay with it.",
-        "He answered in ordinary language. This time he did not add a more impressive sentence afterward. His colleague nodded and let the answer stand. There was room after it for another person's question, which had been missing from the first attempt.",
+        "His colleague asked what he most wanted a listener to understand. Fred pictured the child again. He could have had the tower back up in a minute. The child might still be angry.",
+        "He tried to explain why he wanted to spend a little of the program's time there on the floor, giving the child a chance to find the words. Then he stopped. His colleague was still waiting, just as before. This time Fred noticed.",
       ],
     },
     {
       role: "became",
       title: "What he could carry",
       paragraphs: [
-        "When their hour ended, Fred put the large sheet into his folder as well. It held useful details. But he placed the little card on top, where he would see it before the arrows and additions drew him into their busy streets.",
+        "When their hour ended, Fred put the large sheet into his folder. It held useful details. The little card went on top, where he would see it before the arrows drew him back into their busy streets.",
         "Outside, he paused to fasten his coat. No rehearsal could decide how another person would listen, or what the hearing would produce. He had found an opening he could say plainly. For this walk, that was what he had to carry.",
       ],
     },
@@ -70,8 +70,8 @@ const story = {
       role: "bridge",
       title: "An imagined preparation",
       paragraphs: [
-        "The rehearsal you have read is fiction, not the recorded story of Fred Rogers's testimony. Its small ending is an explanation made clearer. Whether caring work receives the support it needs remains beyond this scene.",
-        "There is no requirement to speak beautifully about anything difficult in your own life. You may rest with the image of the smaller card: a few words, and enough space for someone else to listen.",
+        "Fred Rogers spoke at a Senate hearing about making time for children's feelings. The rehearsal, the tower of blocks and the listening colleague are imagined. The question of funding lies outside this room.",
+        "It can take a while to find words for something you care about. Here, halfway through a sentence, Fred looks up and finds someone willing to wait.",
       ],
     },
   ],

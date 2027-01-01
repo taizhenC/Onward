@@ -37,8 +37,8 @@ const story = {
       role: "response",
       title: "Staying With the Work",
       paragraphs: [
-        "Before the visitor reaches for her gloves, Edmonia asks her to stay beside the table a little longer. Not to decide whether the head is good. Just to look at it from the other side. She moves a chair out of the way.",
-        "The visitor seems uncertain. She is no sculptor. Edmonia says that is all right; she is not asking for a verdict. The visitor leans down again, this time with her smile gone and her attention on the clay.",
+        "Before the visitor reaches for her gloves, Edmonia asks her to stay beside the table a little longer. Would she look at the head from the other side? Edmonia moves a chair out of the way.",
+        "The visitor hesitates. She is no sculptor. Edmonia says that is all right. She would like to know what the other woman sees. The visitor leans down again, this time with her attention on the clay.",
       ],
     },
     {
@@ -53,8 +53,8 @@ const story = {
       role: "turning_point",
       title: "A Question of Shape",
       paragraphs: [
-        "She asks the visitor to keep pointing while she moves around the table. From this angle, the ear is not the whole trouble; the side of the head slopes differently. She presses a thumb against a spare lump of clay rather than touching the study yet.",
-        "They look again. No one has explained the entire head. No one has declared Edmonia a success or a failure. There is simply a difference she can examine, and she finds herself asking the visitor one more question.",
+        "She asks the visitor to keep pointing while she moves around the table. From here Edmonia can follow the slope of the head all the way down to the fingertip. The two sides begin to differ well above the ear.",
+        "Her thumb sinks into a spare lump of clay. She leaves the study alone for the moment. If the visitor moves round to this side, can she see where the slope begins to change?",
       ],
     },
     {
@@ -62,15 +62,15 @@ const story = {
       title: "After the Door Closes",
       paragraphs: [
         "When the visitor leaves, Edmonia draws the head from the troublesome side. Her first drawing exaggerates the slope. She tries again. The second does not solve it either, but she can place the two sketches together and see what changed.",
-        "She covers the clay for the evening. The visit has not produced a finished sculpture, and the compliment was not a lie. Beside the covered head lie two imperfect drawings, made after someone stayed long enough to look.",
+        "She covers the clay for the evening and leaves the drawings beside it. In the morning, when she turns the head toward the window, she knows which side she wants to see first.",
       ],
     },
     {
       role: "bridge",
       title: "No Verdict",
       paragraphs: [
-        "This visitor and this revision are fiction. They do not complete the historical record of Edmonia Lewis's request, or tell us how a particular criticism actually felt to her. Her real words supplied a question, not this answer.",
-        "The imagined worktable remains a place where admiration and uncertainty can sit together. If the scene stays with you, it need not decide anything about your talent, your next attempt or the kind of response you want.",
+        "Lydia Maria Child reported that Edmonia Lewis asked to hear where her work fell short. The visitor, the clay head and the sting of having someone point to one uneven ear are inventions.",
+        "Having someone look closely at your work can be exactly what you wanted. It can also be uncomfortable. Here the visitor stays a little longer, and the two women get to look together.",
       ],
     },
   ],

@@ -31,47 +31,47 @@ const story = {
       title: "The drawing looks back",
       paragraphs: [
         "She glanced between the sketch and the dress. It would be easy to keep looking at the sketch. There, every decision still appeared to have been the right one, and the person inside the clothes had no need to sit down.",
-        "This new direction had seemed so clear when she described it: different bridal clothes, with room for a different sensibility. Now the whole large idea had narrowed to a small practical question about fabric. She did not yet have its answer.",
+        "She had wanted to make a simpler kind of wedding dress. On paper she could see just how to do it. Here in the room she was beginning to wonder what would happen to that beautiful fold the minute the wearer pulled up a chair.",
       ],
     },
     {
       role: "response",
       title: "Try the chair",
       paragraphs: [
-        "Vera asked the model to try sitting. A colleague brought a chair away from the wall. They watched what happened, then talked about where the fabric caught. Nobody needed to defend the sketch. The dress was giving them information it could not give on a hanger.",
-        "She loosened the pinned fold and stepped back. The line changed. Some of what she had liked disappeared with it, which was irritating, but the model stood and sat with more ease. Vera asked her to cross the room again.",
+        "Vera asked the model to try sitting. A colleague brought a chair away from the wall. Halfway down, the model put a hand on the spot where the fabric caught. Vera crouched beside the chair to see what was happening to the fold.",
+        "She loosened the pinned fold and stepped back. The line changed. Some of what she had liked disappeared with it, which was irritating, but the model stood and sat more easily. Vera asked how that felt, then watched her cross the room again.",
       ],
     },
     {
       role: "struggle",
       title: "Neither version",
       paragraphs: [
-        "Now the shape was too loose in another place. They tried a smaller adjustment, then undid it. A pin went back into the cushion; another came out. The afternoon advanced through versions that no one would photograph or remember as a finished design.",
-        "Vera brought her experience to each attempt, but experience did not spare her the attempts. She could see what was wrong sooner than she could see what would work. The model rested while Vera and her colleague examined the sample off the body.",
+        "Now the shape was too loose in another place. They tried a smaller adjustment, then undid it. A pin went back into the cushion. Another came out.",
+        "Vera could see what was wrong sooner than she could see what would work. While the model rested, Vera and her colleague put the dress back on the stand. There, infuriatingly, it looked lovely again.",
       ],
     },
     {
       role: "turning_point",
       title: "Follow the movement",
       paragraphs: [
-        "Her colleague held the fabric while Vera shifted the fold rather than tightening it. They had been trying to preserve the drawing's line. This new position gave the movement a little space of its own. From the side, it made a different line altogether.",
-        "The model tried it once more. She walked, turned, and took the chair. Vera watched the fabric settle. The result was not the dress she had drawn that morning. It was, at last, a version worth looking at while someone lived inside it.",
+        "Her colleague held the fabric while Vera shifted the fold a little to one side. She stepped back. From here the line was quite different from the one in the drawing. They asked the model to try it once more.",
+        "She walked across the room. The hem went with her at every step. She turned, sat down and let the fabric settle. Vera was still watching the fold when she noticed where the model's hands were. Both rested in her lap.",
       ],
     },
     {
       role: "became",
       title: "A useful revision",
       paragraphs: [
-        "There were still finishing questions. Vera marked them instead of pretending the sample was ready. She thanked the model, checked the changes with her colleague, and made a new sketch with the revised fold in its unfamiliar place.",
-        "She kept the first drawing too. It no longer embarrassed her or needed to win the argument. It showed where they had begun. On the stand, the sample waited for the next session, carrying a few careful marks toward work that remained to be done.",
+        "There were still questions about the finish. Vera marked them, thanked the model and checked the changes with her colleague. Then she drew the dress again, with the fold in its unfamiliar place.",
+        "She laid the drawings side by side. Only a little distance on the paper separated the two folds. It had taken three people and most of an afternoon to get from one to the other.",
       ],
     },
     {
       role: "bridge",
       title: "Not an origin myth",
       paragraphs: [
-        "This studio session is invented. It does not explain Vera Wang's business, claim access to her private thoughts, or turn a single design adjustment into the reason for a career. It ends with a sample that still needs work.",
-        "There is no finished design required from you here. If you want to keep anything from the fiction, perhaps it is the first drawing remaining on the table beside the second. A changed idea need not erase the work that brought it there.",
+        "Vera Wang brought years of experience to her bridal business. This fitting is fiction, down to the two drawings and the afternoon it took to get the hem to move.",
+        "Perhaps you've had a good idea change shape in someone else's hands. There is room on this table for both drawings, including the one you loved at the start.",
       ],
     },
   ],

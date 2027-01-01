@@ -31,7 +31,7 @@ const story = {
       role: "dark_moment",
       title: "The same corner",
       paragraphs: [
-        "He lost the passage at the same corner as before. Nothing dramatic happened. The sound continued without becoming the thing he intended, and then he stopped. He knew enough music to hear the distance between his attempt and what the tune seemed to be asking.",
+        "He came in too soon. For a few notes he tried to put it right while he played. The phrase in his head went one way and the sound coming out of the horn went another. He stopped.",
         "For a moment he considered playing something else, something quick and familiar that his hands already understood. It would fill the room. It would also leave the question untouched. He lowered the instrument and looked at the place on the keyboard where he had become confused.",
       ],
     },
@@ -39,40 +39,40 @@ const story = {
       role: "response",
       title: "A smaller question",
       paragraphs: [
-        "He asked to hear that part again. Not the whole tune, and not an account of everything he ought to know. Just the small stretch where one thing became another. Monk played it, and John listened without trying to prepare his own entrance at the same time.",
-        "Then he tried it slowly. The first notes arrived where he meant them to. The next did not. This time he could point to the difficulty instead of waving a hand at the entire piece. He asked another question, more specific than the first.",
+        "He asked to hear the few notes on either side of the spot where he kept getting ahead. Monk played them. For once John could listen all the way through without having to get ready to come in.",
+        "Then he tried it slowly. The first notes arrived where he meant them to. The next came early. This time he could point to the very note. He asked Monk what the piano was doing just before it.",
       ],
     },
     {
       role: "struggle",
       title: "Again is not the same",
       paragraphs: [
-        "They repeated the passage until repetition made it briefly unfamiliar. John rubbed his thumb against the instrument and waited. Listening once more was not automatically useful; he had been waiting for the sound to arrange itself inside him without noticing exactly what he kept missing.",
-        "The written music gave his eyes something his ears had not held. He followed the shape on the page, then looked back toward the piano. It was neither a revelation nor an embarrassment to find marks there. They were another way of putting the question within reach.",
+        "They went over the passage until the familiar notes began to sound strange. John rubbed his thumb against the horn. Somewhere along the way he had begun listening for his mistake. He could almost hear it coming, even when Monk played alone.",
+        "With the written music in front of him, he could follow the piano right up to his entrance. He looked from the page to Monk's hands and back again. There was a little more time there than he had been giving himself.",
       ],
     },
     {
       role: "turning_point",
       title: "Enough to continue",
       paragraphs: [
-        "On the next attempt he passed the difficult corner and nearly stopped from surprise. The piano kept moving. He followed, less neatly through the following phrase, until they reached a place where both could pause. He glanced back at the written passage to see what had changed.",
-        "The page had not changed. He had used it differently, and somebody had stayed with the problem long enough to help. He did not announce that he had learned the tune. He put the horn to his mouth and asked to begin a little earlier.",
+        "On the next attempt he made it past the difficult spot and nearly stopped from surprise. The piano kept moving. John went on, a little raggedly, until they reached a place where both could pause.",
+        "He glanced back at the page. There was the same note in the same place. He asked if they could begin a little farther back this time, then lifted the horn.",
       ],
     },
     {
       role: "became",
       title: "When the piano rests",
       paragraphs: [
-        "Later, in a performance imagined for this story, the piano fell quiet while John was still playing. For a beat the room felt wider than it had before. The familiar support was absent, and no rehearsed sentence in his head supplied a replacement for it.",
-        "He heard the bass beneath him. He followed its movement, found his place and carried the phrase forward without making it especially impressive. When the piano returned, he did not lean into it quite so urgently. There had been other music to listen to while it was gone.",
+        "Later, in a performance imagined for this story, the piano fell quiet while John was still playing. For a beat the room felt wider than it had before. He missed those few notes that told him when to come in.",
+        "Then he heard the bass. He followed its movement and found his place. When the piano came back in, John was still listening to the bass.",
       ],
     },
     {
       role: "bridge",
       title: "Not alone in the music",
       paragraphs: [
-        "The particular rehearsal and performance are invented. Coltrane's own accounts describe questions, repeated practice and assistance from fellow musicians. This fiction stays inside that modest possibility: being experienced and needing help can occupy the same chair without one cancelling the other.",
-        "Your difficulty need not resemble his or lead to any celebrated work. There is no test waiting at the end of this page. Only a room in which a question can remain a question, and another person's contribution need not make your own part less yours.",
+        "The mistimed entrance and the later performance are invented. John Coltrane did describe asking Monk questions and watching him play the answers. He also recalled relying on the bass when the piano fell silent.",
+        "Sometimes it takes a practiced ear to hear exactly where you're lost. There is something companionable about the end of this rehearsal. John wants to start a little farther back, and somebody is there to play it with him.",
       ],
     },
   ],

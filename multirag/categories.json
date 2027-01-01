@@ -1,0 +1,143 @@
+[
+  {
+    "id": "starting_over",
+    "name": "Starting over and finding direction",
+    "description": "The path I counted on has ended, or I have spent years following a path that never felt like mine. I have to work out who I am and what to try next.",
+    "examples": [
+      "I can do a lot of things but none of them feels like a calling.",
+      "It feels ridiculous to be a beginner at my age.",
+      "I got the freedom I wanted and now I feel lost.",
+      "I spent years preparing for a future that fell through.",
+      "Something happened that made me rethink how I spend my days.",
+      "Everyone else seems so far ahead of me."
+    ],
+    "stages": [
+      "addams", "allende", "chandler", "child", "christie", "darwin", "douglass",
+      "franklin_b", "hurston", "lee", "muir", "owens", "riis", "sanders",
+      "slocum_j", "wang"
+    ]
+  },
+  {
+    "id": "work_and_recognition",
+    "name": "Rejection, failure and unrecognized work",
+    "description": "I put something of myself into my work. It failed, someone dismissed it, or someone else got the credit. I am weighing whether to keep going.",
+    "examples": [
+      "I keep sending my work out and hearing nothing back.",
+      "I froze in front of an audience and now I dread trying again.",
+      "Nobody in my field takes my evidence seriously.",
+      "The project succeeded and my contribution disappeared.",
+      "I worked hard for the promotion and they chose somebody else.",
+      "I have a qualification and an empty appointment book."
+    ],
+    "stages": [
+      "anning", "banting", "bronte_c", "butler", "franklin_b", "lamarr",
+      "marshall", "mcclintock", "poitier", "rachmaninoff", "ramanujan", "rustin",
+      "seacole", "shostakovich", "simone", "slocum_j", "somerville_m", "wang"
+    ]
+  },
+  {
+    "id": "barriers_and_autonomy",
+    "name": "Exclusion and the right to choose",
+    "description": "Other people have decided what someone like me can do. Family pressure, prejudice, unfair rules or coercion are restricting my choices.",
+    "examples": [
+      "My family will only support me if I follow their plan.",
+      "They changed their minds the moment they saw me.",
+      "Getting in would mean hiding part of who I am.",
+      "My background matters more to them than what I can do.",
+      "I met every condition and they still refused to let me go.",
+      "I want to speak freely but someone powerful could punish me."
+    ],
+    "stages": [
+      "anning", "blackwell_e", "bly", "carver", "coleman", "darwin", "equiano",
+      "faraday", "graham", "hughes", "kovalevskaya", "lamarr", "lee", "lewis_e",
+      "rustin", "seacole", "shostakovich", "tallchief"
+    ]
+  },
+  {
+    "id": "shame_and_voice",
+    "name": "Shame, self-doubt and finding a voice",
+    "description": "Being judged or humiliated has changed how I see myself. I feel inadequate, want to hide or struggle to speak up when something matters to me.",
+    "examples": [
+      "They make fun of me and part of me believes them.",
+      "I rehearsed what I wanted to say and still stayed silent.",
+      "I am scared people will discover how little I know.",
+      "I wish I could take back that very public mistake.",
+      "I feel like a burden to everyone around me.",
+      "I know what I want but I cannot make myself understood."
+    ],
+    "stages": [
+      "addams", "andersen", "banting", "berlin_i", "blackwell_e", "coltrane",
+      "faraday", "graham", "jones", "keller", "lindgren", "poitier", "rachmaninoff",
+      "ramanujan", "rogers", "simone", "somerville_m", "sullivan_a", "wilson"
+    ]
+  },
+  {
+    "id": "loss_and_separation",
+    "name": "Grief, heartbreak and loneliness",
+    "description": "I miss a person, a relationship or a place that gave me a sense of belonging. I am living with the absence, whether it came through death, separation, rejection or exile.",
+    "examples": [
+      "I still reach for the phone to call someone who died.",
+      "I love someone who cannot return the feeling.",
+      "I miss speaking my language and feeling at home.",
+      "I feel invisible even in a crowd.",
+      "Another loss came before I had time to grieve the first.",
+      "I am missing years of my child's life."
+    ],
+    "stages": [
+      "allende", "charles_r", "christie", "fitzgerald_e", "jacobs", "jones",
+      "lewis", "lindgren", "rogers", "shelley_m", "yeats"
+    ]
+  },
+  {
+    "id": "care_and_responsibility",
+    "name": "Caring for others and carrying responsibility",
+    "description": "Someone is relying on me. I am afraid of letting them down, torn between family needs and my own, or taking on responsibility before I feel ready.",
+    "examples": [
+      "I look at my baby and wonder how anyone trusted me with this.",
+      "I am working as hard as I can and my family still needs more.",
+      "Suddenly everyone is looking to me to make the decisions.",
+      "I want to protect my children even if I cannot be with them.",
+      "People sacrificed a lot for me and I feel I failed them.",
+      "People still need my help and I have nothing left to give."
+    ],
+    "stages": [
+      "angelou", "berlin_i", "graham", "grant", "jacobs", "lindgren",
+      "nightingale", "shelley_m", "simone"
+    ]
+  },
+  {
+    "id": "survival_and_displacement",
+    "name": "Losing safety, income or a home",
+    "description": "The basics of my life are uncertain. I may have had to flee, lost my livelihood or run out of money. I need shelter, food, safety or a way to support myself.",
+    "examples": [
+      "I got away but I still have to watch my back.",
+      "I keep doing the math and there is no money for food.",
+      "I lost my home and have nowhere familiar to go.",
+      "They never paid me for the work I did.",
+      "My business collapsed and the debts are still here.",
+      "I need to take whatever work I can find to get by."
+    ],
+    "stages": [
+      "allende", "berlin_i", "carver", "charles_r", "douglass", "equiano",
+      "fitzgerald_e", "grant", "hurston", "jacobs", "lewis_e", "owens",
+      "riis", "sanders", "sullivan_a", "washington_b"
+    ]
+  },
+  {
+    "id": "health_and_recovery",
+    "name": "Illness, disability, burnout and recovery",
+    "description": "My health, energy or ability to do everyday things has changed. I may be living with a disability, facing a diagnosis, exhausted from overwork or trying to break a cycle of addiction.",
+    "examples": [
+      "The diagnosis changed how much time I thought I had.",
+      "An injury took away something I used to do without thinking.",
+      "People keep telling me what my body will never do.",
+      "I wake up exhausted even after a full night of sleep.",
+      "I promised I would stop drinking and it happened again.",
+      "Using cost me a job I loved and I still need help quitting."
+    ],
+    "stages": [
+      "chandler", "charles_r", "coltrane", "grant", "jones", "keller",
+      "muir", "nightingale", "oconnor", "rudolph", "wilson"
+    ]
+  }
+]

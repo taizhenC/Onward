@@ -1,0 +1,100 @@
+{
+  "size": 300,
+  "catalog_sha256": "5fbf4824f12440489a8fb83a1009c4cfbaa9913d94f532291a1cd667ac1ad6fc",
+  "real_cerebras": null,
+  "base": {
+    "semantic": {
+      "first": 100,
+      "top2": 100,
+      "top6": 101,
+      "positives": 101,
+      "adult_first": 84,
+      "adult_positives": 85,
+      "hard_confusions": 0
+    },
+    "flat": {
+      "first": 100,
+      "top2": 100,
+      "top6": 101,
+      "positives": 101,
+      "adult_first": 84,
+      "adult_positives": 85,
+      "hard_confusions": 0
+    },
+    "calls_by_specialist": {
+      "work_and_recognition": 34,
+      "starting_over": 38,
+      "comparisons": 61,
+      "survival_and_displacement": 26,
+      "care_and_responsibility": 24,
+      "loss_and_separation": 20,
+      "health_and_recovery": 24,
+      "shame_and_voice": 29,
+      "barriers_and_autonomy": 24
+    }
+  },
+  "challenge_sha256": "6cfd247a7cad30768fc297779a982a43085d139953574fbce0c99b3dfbcbf2b8",
+  "challenge": {
+    "semantic": {
+      "first": 18,
+      "top2": 22,
+      "top6": 23,
+      "positives": 24,
+      "adult_first": 18,
+      "adult_positives": 24,
+      "hard_confusions": 0
+    },
+    "flat": {
+      "first": 18,
+      "top2": 22,
+      "top6": 23,
+      "positives": 24,
+      "adult_first": 18,
+      "adult_positives": 24,
+      "hard_confusions": 0
+    },
+    "calls_by_specialist": {
+      "work_and_recognition": 13,
+      "shame_and_voice": 4,
+      "comparisons": 27,
+      "care_and_responsibility": 6,
+      "starting_over": 14,
+      "survival_and_displacement": 11,
+      "barriers_and_autonomy": 6,
+      "loss_and_separation": 7,
+      "health_and_recovery": 3
+    }
+  },
+  "holdout_sha256": "2e2fc6e3571e8ddc1610dd2bb72dc4832e5f00c44280c849e714fe07545679c8",
+  "holdout": {
+    "semantic": {
+      "first": 18,
+      "top2": 23,
+      "top6": 23,
+      "positives": 24,
+      "adult_first": 18,
+      "adult_positives": 24,
+      "hard_confusions": 0
+    },
+    "flat": {
+      "first": 18,
+      "top2": 23,
+      "top6": 24,
+      "positives": 24,
+      "adult_first": 18,
+      "adult_positives": 24,
+      "hard_confusions": 0
+    },
+    "calls_by_specialist": {
+      "work_and_recognition": 11,
+      "health_and_recovery": 6,
+      "comparisons": 18,
+      "care_and_responsibility": 9,
+      "shame_and_voice": 5,
+      "starting_over": 12,
+      "loss_and_separation": 5,
+      "survival_and_displacement": 7,
+      "barriers_and_autonomy": 2
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "base": {
+    "split": "base",
+    "shortlist_hash": "24be1e68d7b7865b3631d8dd6d87ae48d40ea7c9419cca7ef911112379651174",
+    "plan": {
+      "mode": "dry-run",
+      "split": "base",
+      "cases": 104,
+      "positives": 101,
+      "misses": 3,
+      "hard": 44,
+      "plannedCalls": 208,
+      "calls": 0
+    },
+    "calls_by_specialist": {
+      "work_and_recognition": 34,
+      "starting_over": 41,
+      "comparisons": 62,
+      "survival_and_displacement": 25,
+      "loss_and_separation": 22,
+      "care_and_responsibility": 25,
+      "health_and_recovery": 25,
+      "shame_and_voice": 29,
+      "barriers_and_autonomy": 25
+    },
+    "retrieval": {
+      "keyword": {
+        "first": 92,
+        "top2": 95,
+        "top6": 101,
+        "positives": 101,
+        "adult_first": 77,
+        "adult_positives": 85,
+        "hard_confusions": 0
+      },
+      "keyword_prompt_order": {
+        "first": 91,
+        "top2": 94,
+        "top6": 101,
+        "positives": 101,
+        "adult_first": 76,
+        "adult_positives": 85,
+        "hard_confusions": 0
+      },
+      "flat": {
+        "first": 100,
+        "top2": 101,
+        "top6": 101,
+        "positives": 101,
+        "adult_first": 84,
+        "adult_positives": 85,
+        "hard_confusions": 0
+      },
+      "semantic": {
+        "first": 100,
+        "top2": 101,
+        "top6": 101,
+        "positives": 101,
+        "adult_first": 84,
+        "adult_positives": 85,
+        "hard_confusions": 0
+      }
+    },
+    "real_cerebras": null
+  },
+  "extra": {
+    "split": "extra",
+    "shortlist_hash": "b01972a78fb2b62b7e413a682940ec3985d37b244bdd35e4f6ef589f6ae99bdc",
+    "plan": {
+      "mode": "dry-run",
+      "split": "extra",
+      "cases": 20,
+      "positives": 18,
+      "misses": 2,
+      "hard": 0,
+      "plannedCalls": 40,
+      "calls": 0
+    },
+    "calls_by_specialist": {
+      "work_and_recognition": 7,
+      "comparisons": 10,
+      "starting_over": 10,
+      "care_and_responsibility": 5,
+      "shame_and_voice": 4,
+      "survival_and_displacement": 7,
+      "loss_and_separation": 5,
+      "barriers_and_autonomy": 6,
+      "health_and_recovery": 5
+    },
+    "retrieval": {
+      "keyword": {
+        "first": 2,
+        "top2": 6,
+        "top6": 13,
+        "positives": 18,
+        "adult_first": 2,
+        "adult_positives": 15,
+        "hard_confusions": 0
+      },
+      "keyword_prompt_order": {
+        "first": 1,
+        "top2": 5,
+        "top6": 13,
+        "positives": 18,
+        "adult_first": 1,
+        "adult_positives": 15,
+        "hard_confusions": 0
+      },
+      "flat": {
+        "first": 17,
+        "top2": 17,
+        "top6": 18,
+        "positives": 18,
+        "adult_first": 14,
+        "adult_positives": 15,
+        "hard_confusions": 0
+      },
+      "semantic": {
+        "first": 17,
+        "top2": 17,
+        "top6": 18,
+        "positives": 18,
+        "adult_first": 14,
+        "adult_positives": 15,
+        "hard_confusions": 0
+      }
+    },
+    "real_cerebras": null
+  },
+  "october": {
+    "split": "october",
+    "shortlist_hash": "9121f79120ad1efbfcaa74c797cf2cac8389a463d1c72ed2b06f356feb496c1c",
+    "plan": {
+      "mode": "dry-run",
+      "split": "october",
+      "cases": 9,
+      "positives": 9,
+      "misses": 0,
+      "hard": 0,
+      "plannedCalls": 18,
+      "calls": 0
+    },
+    "calls_by_specialist": {
+      "work_and_recognition": 9,
+      "health_and_recovery": 1,
+      "comparisons": 10,
+      "survival_and_displacement": 3,
+      "care_and_responsibility": 1,
+      "barriers_and_autonomy": 2,
+      "shame_and_voice": 2,
+      "starting_over": 2
+    },
+    "retrieval": {
+      "keyword": {
+        "first": 0,
+        "top2": 0,
+        "top6": 4,
+        "positives": 9,
+        "adult_first": 0,
+        "adult_positives": 9,
+        "hard_confusions": 0
+      },
+      "keyword_prompt_order": {
+        "first": 0,
+        "top2": 0,
+        "top6": 4,
+        "positives": 9,
+        "adult_first": 0,
+        "adult_positives": 9,
+        "hard_confusions": 0
+      },
+      "flat": {
+        "first": 5,
+        "top2": 6,
+        "top6": 9,
+        "positives": 9,
+        "adult_first": 5,
+        "adult_positives": 9,
+        "hard_confusions": 0
+      },
+      "semantic": {
+        "first": 5,
+        "top2": 6,
+        "top6": 9,
+        "positives": 9,
+        "adult_first": 5,
+        "adult_positives": 9,
+        "hard_confusions": 0
+      }
+    },
+    "real_cerebras": null
+  },
+  "blind": {
+    "split": "blind",
+    "shortlist_hash": "41b1ac4905df265665f47879a3443787c9db3e4e032592cb20dde5a63db61c7f",
+    "plan": {
+      "mode": "dry-run",
+      "split": "blind",
+      "cases": 20,
+      "positives": 20,
+      "misses": 0,
+      "hard": 20,
+      "plannedCalls": 40,
+      "calls": 0
+    },
+    "calls_by_specialist": {
+      "health_and_recovery": 6,
+      "survival_and_displacement": 9,
+      "work_and_recognition": 16,
+      "comparisons": 17,
+      "loss_and_separation": 1,
+      "starting_over": 7,
+      "care_and_responsibility": 4,
+      "barriers_and_autonomy": 7,
+      "shame_and_voice": 1
+    },
+    "retrieval": {
+      "keyword": {
+        "first": 1,
+        "top2": 3,
+        "top6": 9,
+        "positives": 20,
+        "adult_first": 1,
+        "adult_positives": 20,
+        "hard_confusions": 1
+      },
+      "keyword_prompt_order": {
+        "first": 1,
+        "top2": 3,
+        "top6": 9,
+        "positives": 20,
+        "adult_first": 1,
+        "adult_positives": 20,
+        "hard_confusions": 1
+      },
+      "flat": {
+        "first": 16,
+        "top2": 18,
+        "top6": 20,
+        "positives": 20,
+        "adult_first": 16,
+        "adult_positives": 20,
+        "hard_confusions": 0
+      },
+      "semantic": {
+        "first": 16,
+        "top2": 18,
+        "top6": 20,
+        "positives": 20,
+        "adult_first": 16,
+        "adult_positives": 20,
+        "hard_confusions": 0
+      }
+    },
+    "real_cerebras": null
+  }
+}
